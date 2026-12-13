@@ -1,0 +1,9 @@
+# Free VM Provisioning Examples
+> Parameterised, dry-run-by-default bash examples for creating a small
+> Azure VM (az), a small GCP instance (gcloud), and base-provisioning a
+> fresh Debian/Ubuntu VPS. No credentials or account details; free-tier
+> terms must be verified in provider documentation.
+
+- README.md: script table, safety defaults, examples, checks
+- install_azure.sh / install_gcp.sh / install_vyce.sh: the examples
+- docs/ARCHITECTURE.md: design and non-goals
